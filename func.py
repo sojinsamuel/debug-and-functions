@@ -175,3 +175,10 @@ print(
     ),
     getitem(data, "a"),
 )
+
+
+def function(a, b, /, c, d, *, e, f):
+    print(a, b, c, d, e, f)
+
+
+function(1, 2, 3, 4, e=5, f=6)
