@@ -123,3 +123,33 @@ thur = Task(init_tasks)
 wed.add_task("write")
 print(wed.tasks)
 print(thur.tasks)
+
+
+def new_func(name="world"):
+    """Greetings function"""
+    print("Hello", name)
+
+
+# import os
+print("#" * 42)
+new_func()
+print(new_func.__defaults__)
+print(new_func.__name__)
+print(new_func.__doc__)
+new_func.__secretdata__ = "alien files"
+print(new_func.__secretdata__)
+
+import time
+
+
+## Managing state with function attributes
+def timestamp_logger():
+    timestamp_logger.log.append(time.time())
+
+
+timestamp_logger.log = []
+
+timestamp_logger()
+timestamp_logger()
+
+print(*timestamp_logger.log)
