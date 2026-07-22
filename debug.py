@@ -22,6 +22,10 @@ print(sum(int(n) for n in numbers))
 x = 5
 y = 7
 
-assert x == y, f"{x = }, {y = }"
+# assert x == y, f"{x = }, {y = }"
 # Assert statement can be disabled in python
 # command: python3 -O --> __debug__ --> False
+
+import sys
+
+print(sys.version)
